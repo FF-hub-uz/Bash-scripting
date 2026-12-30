@@ -1,4 +1,5 @@
 #!/bin/bash
+# version 1.1
 
 output_file="final_wordlist.txt"
 > "$output_file"
