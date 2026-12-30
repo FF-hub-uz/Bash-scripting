@@ -192,7 +192,7 @@ nmap(){
   read -p "[+] Write Target IP: " ip
   read -p "[+] Ports (e.g. 22,80,443 or -p- for all): " ports
   command nmap -sV -A -T4 -p "$ports" "$ip" | tee nmap_result.txt
-  echo "[+] Scan saved to nmap_last.txt" 
+  echo "[+] Scan saved to nmap_result.txt" 
   read -p "[+] You want somethink else?(Y/n)" a
 
   if [[ $a == "Y" || $a == "y" ]];then
