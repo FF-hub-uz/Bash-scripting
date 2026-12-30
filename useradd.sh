@@ -1,4 +1,5 @@
 #!/usr/bin/bash
+# version 1.1
 
 # Цвета
 RED='\033[0;31m'
