@@ -37,6 +37,7 @@ if [[ "$1" == "--help" ]]; then
   echo "  --groupdel    Delete a group"
   echo "  --usermod     Add user to group"
   echo "  --gpasswd     Remove user from group"
+  echo "  --help        Show this help"
   exit
 fi
 
